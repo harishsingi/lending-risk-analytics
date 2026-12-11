@@ -1,0 +1,20 @@
+[
+  {
+    "loan_id": "L001",
+    "origination_month": "2025-01",
+    "term_months": 36,
+    "principal": 12000,
+    "grade": "B",
+    "purpose": "debt_consolidation",
+    "monthly_payment": 390
+  },
+  {
+    "loan_id": "L002",
+    "origination_month": "2025-01",
+    "term_months": 24,
+    "principal": 8000,
+    "grade": "D",
+    "purpose": "small_business",
+    "monthly_payment": 365
+  }
+]

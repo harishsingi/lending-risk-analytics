@@ -1,0 +1,22 @@
+{
+  "delinquency_buckets": [
+    "current",
+    "30",
+    "60",
+    "90",
+    "120+",
+    "charged_off",
+    "paid_off"
+  ],
+  "default_bucket": "charged_off",
+  "dq_gates": {
+    "min_loan_count": 10,
+    "max_quarantine_rate": 0.2,
+    "max_missing_rate": 0.05
+  },
+  "segments": [
+    "grade",
+    "purpose"
+  ],
+  "vintage_max_mob": 12
+}
